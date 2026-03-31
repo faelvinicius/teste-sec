@@ -1,0 +1,2 @@
+access_key_id=AKIAUGFFQDACEF7FCGWR
+secret_access_key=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
